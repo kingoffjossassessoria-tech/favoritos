@@ -20,5 +20,5 @@ function createConversationTargets(ajaStorage, DEFAULT_CONVERSATION_TARGET) {
 
 const current = document.currentScript;
 const ticket = new URL(current.dataset?.ajaSourceUrl || current.src).searchParams.get('ticket');
-window.__AJA_ACCEPT_GOALS_UPDATE__?.(ticket, "1.6.163", createConversationTargets);
+window.__AJA_ACCEPT_GOALS_UPDATE__?.(ticket, "1.6.164", createConversationTargets);
 })();
