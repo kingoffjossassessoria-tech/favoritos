@@ -69,6 +69,7 @@ function createCallbackFunctions({CONFIG, document, interactionElementVisible, s
     return {hasCallbackQueue, updateCallbackCard};
 }
 
-const ticket = new URL(document.currentScript.src).searchParams.get('ticket');
-window.__AJA_ACCEPT_CALLBACK_UPDATE__?.(ticket, "1.6.161", createCallbackFunctions);
+const current = document.currentScript;
+const ticket = new URL(current.dataset?.ajaSourceUrl || current.src).searchParams.get('ticket');
+window.__AJA_ACCEPT_CALLBACK_UPDATE__?.(ticket, "1.6.162", createCallbackFunctions);
 })();
